@@ -1,1 +1,17 @@
-
+{
+  "roc_auc": 0.7424274955712479,
+  "pr_auc": 0.34732507565675236,
+  "brier": 0.1307543984109306,
+  "baseline_logreg_auc": 0.6782994141111754,
+  "base_rate": 0.21222775156724616,
+  "test_rows": 16579,
+  "train_rows": 77365,
+  "high_risk_precision": 0.3474623535973229,
+  "high_risk_recall": 0.4245315161839864,
+  "high_risk_share": 0.21629772603896497,
+  "best_iteration": 290,
+  "target_auc": 0.7,
+  "meets_target": true,
+  "trained_at": "2026-12-08 09:22",
+  "data_file": "KaggleV2-May-2016.csv"
+}
